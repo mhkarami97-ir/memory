@@ -1,10 +1,12 @@
 # Site
 name: "خاطرات"
 title: "خاطرات"
-description: "دفترچه خاطرات"
+description: "خاطرات و یادداشت‌های شخصی محمد حسین کرمی"
+lang: fa
+url: "https://mhkarami97.ir"
 logo: 'assets/images/my.jpg'
 favicon: 'assets/images/favicon.png'
-baseurl: /
+baseurl: "/memory"
 google_analytics: 'G-2KGKGYQR60'
 include: ["_pages"]
 permalink: /:title/
